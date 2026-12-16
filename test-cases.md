@@ -11,9 +11,11 @@
 3. Add the product to the cart
 4. Open the cart
 
-**Expected:** the total equals the merchant price plus delivery plus tax, and matches the price shown on the product page
-**Actual:** the total matched the product price, delivery was free, and no tax was added
-**Result:** Pass
+*Expected:* the total equals the merchant price plus delivery plus tax, and matches the price shown on the product page
+
+*Actual:* the total matched the product price, delivery was free, and no tax was added
+
+*Result:* Pass
 
 ---
 
@@ -27,6 +29,28 @@
 2. Increase the quantity with the + control past the maximum
 3. Repeat on a second product with a different limit
 
-**Expected:** when the maximum is reached, the site shows a message explaining the limit
-**Actual:** the quantity silently stops at the limit, with no message
-**Result:** Fail — see BUG-001
+*Expected:* when the maximum is reached, the site shows a message explaining the limit
+
+*Actual:* the quantity silently stops at the limit, with no message
+
+*Result:* Fail — see BUG-001
+
+--- 
+
+## TC-003 - Smartphone filter with Samsung selected
+
+**Product:** noon.com
+
+**Precondition:** The Noon home page is open.
+
+**Steps***
+1. Open *Electronics & Mobile* from the home page.
+2. Select the *Smartphone* category.
+3. Select *Samsung* as the brand.
+4. Check the product types in the filtered results.
+
+*Expected:* Only smartphones appear in the filtered results, with no screens or accessories.
+
+*Actual:* Only smartphones appeared. No screens or accessories appeared.
+
+*Result:* Pass
