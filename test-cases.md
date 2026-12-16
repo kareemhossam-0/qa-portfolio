@@ -54,3 +54,24 @@
 *Actual:* Only smartphones appeared. No screens or accessories appeared.
 
 *Result:* Pass
+
+---
+
+---
+
+## TC-004 - Removing the Samsung filter keeps the Smartphone filter active
+
+**Product:** noon.com
+
+**Precondition:** The Smartphone category and Samsung brand filters are both active.
+
+**Steps**
+1. Remove only the **Samsung** brand filter.
+2. Check whether the **Smartphone** category filter is still active.
+3. Check the product types in the results.
+
+**Expected:** The Smartphone filter stays active, and the results still show smartphones.
+
+**Actual:** After removing Samsung, the Smartphone filter stayed active and the results showed different phone models.
+
+**Result:** Pass
