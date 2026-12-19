@@ -57,8 +57,6 @@
 
 ---
 
----
-
 ## TC-004 - Removing the Samsung filter keeps the Smartphone filter active
 
 **Product:** noon.com
@@ -75,3 +73,22 @@
 **Actual:** After removing Samsung, the Smartphone filter stayed active and the results showed different phone models.
 
 **Result:** Pass
+
+---
+
+## TC-005 - Search for a term with no matching products
+
+**Product:** noon.com (web)
+
+**Precondition:** the noon home page is open
+
+**Steps**
+1. Type `zzqvxmptk` in the search box and submit.
+2. Read the results heading above the product grid.
+3. Check the first row of products against the search term.
+
+**Expected:** If nothing in the catalogue matches the term, the page shows a no-results message. If it shows suggested products instead, they are clearly labelled as suggestions.
+
+**Actual:** The heading read "1K+ Results for zzqvxmptk", and the first row showed two decorative letter-Z keychains and a school backpack, with no clear match to the term in their visible titles. Only the first row was reviewed.
+
+**Result:** Fail - see BUG-002
