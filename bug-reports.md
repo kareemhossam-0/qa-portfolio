@@ -37,7 +37,12 @@
 **Suggested severity:** Low. The results page loads, but the heading can make shoppers think unrelated-looking items match their search.
 
 
+
+
 <img width="1600" height="900" alt="WhatsApp Image 2026-12-16 at 9 39 13 PM" src="https://github.com/user-attachments/assets/33a540e2-f121-4de5-9735-0bb8bf27f4f2" />
+
+
+**Tracked in Jira: KAN-5**
 
 ---
 
