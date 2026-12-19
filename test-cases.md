@@ -92,3 +92,22 @@
 **Actual:** The heading read "1K+ Results for zzqvxmptk", and the first row showed two decorative letter-Z keychains and a school backpack, with no clear match to the term in their visible titles. Only the first row was reviewed.
 
 **Result:** Fail - see BUG-002
+
+---
+
+## TC-006 - Registration form rejects malformed email addresses
+
+**Product:** jumia.com.eg (web)
+
+**Precondition:** the sign-in / register form is open
+
+**Steps**
+1. Enter `test@` in the email field and submit.
+2. Enter `test@test` (no dot and no domain suffix) and submit.
+3. Try to type a space before a valid email address.
+
+**Expected:** The form rejects an incomplete or malformed email address, tells the user why, and never accepts a value it cannot use.
+
+**Actual:** Both `test@` and `test@test` were rejected with the message "البريد الإلكتروني أو رقم الهاتف الذي تم إدخاله غير صالح". The field also blocks typing a space, so a leading-space value cannot be entered at all.
+
+**Result:** Pass
