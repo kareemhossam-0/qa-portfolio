@@ -36,6 +36,8 @@
 
 **Suggested severity:** Low. The results page loads, but the heading can make shoppers think unrelated-looking items match their search.
 
+**Priority:** Medium - the search page is where every search lands, so a misleading heading reaches more users than one product page
+
 
 
 
