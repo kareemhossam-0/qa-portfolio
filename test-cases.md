@@ -111,3 +111,24 @@
 **Actual:** Both `test@` and `test@test` were rejected with the message "البريد الإلكتروني أو رقم الهاتف الذي تم إدخاله غير صالح". The field also blocks typing a space, so a leading-space value cannot be entered at all.
 
 **Result:** Pass
+
+---
+
+---
+
+## TC-007 - Error message clears when the invalid email is corrected
+
+**Product:** jumia.com.eg (web)
+
+**Precondition:** the sign-in / register form is open
+
+**Steps**
+1. Enter `test@` in the email field and submit, so the invalid-format error appears.
+2. Correct the field to `kareem.test@example.com` without submitting.
+3. Look at the error message.
+
+**Expected:** Once the field holds a valid address, the error message clears, so the user is not told the value is invalid while it is valid.
+
+**Actual:** The red error message stayed on screen after the field was corrected, before resubmitting.
+
+**Result:** Fail - UX observation, low severity, not a functional defect
