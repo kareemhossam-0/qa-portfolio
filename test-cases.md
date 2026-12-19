@@ -43,7 +43,7 @@
 
 **Precondition:** The Noon home page is open.
 
-**Steps***
+**Steps**
 1. Open *Electronics & Mobile* from the home page.
 2. Select the *Smartphone* category.
 3. Select *Samsung* as the brand.
