@@ -114,8 +114,6 @@
 
 ---
 
----
-
 ## TC-007 - Error message clears when the invalid email is corrected
 
 **Product:** jumia.com.eg (web)
@@ -132,3 +130,23 @@
 **Actual:** The red error message stayed on screen after the field was corrected, before resubmitting.
 
 **Result:** Fail - UX observation, low severity, not a functional defect
+
+---
+
+## TC-008 - Search for a term with no matching products shows a no-results message
+
+**Product:** jumia.com.eg (web)
+
+**Precondition:** the Jumia home page is open
+
+**Steps**
+1. Type `zzqvxmptk` in the search box and submit.
+2. Read the message on the results page.
+
+**Expected:** The page tells the user there are no results for the term, and offers a way to continue.
+
+**Actual:** The page showed "لا توجد نتائج بحث عن "zzqvxmptk"" with three short suggestions and a "العودة للصفحة الرئيسية" button. No unrelated products were listed as results.
+
+**Result:** Pass
+
+<img width="1600" height="501" alt="WhatsApp Image 2026-12-19 at 5 28 20 PM" src="https://github.com/user-attachments/assets/7a6a5cdd-2fea-434c-b2db-42ee353f2494" />
